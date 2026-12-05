@@ -485,16 +485,16 @@ section {
    ========================================== */
 .certificate-gallery {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 30px;
+    flex-wrap: wrap;
+    gap: 25px;
     margin-top: 30px;
 }
 
 .certificate-gallery img {
-    width: 80%;
-    max-width: 700px;
+    width: 45%;
+    max-width: 450px;
     height: auto;
     object-fit: contain;
     border-radius: 10px;
@@ -502,7 +502,13 @@ section {
 }
 
 .certificate-gallery img:hover {
-    transform: scale(1.02);
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .certificate-gallery img {
+        width: 100%;
+    }
 }
 
 /* ==========================================
